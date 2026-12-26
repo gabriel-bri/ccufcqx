@@ -3,7 +3,7 @@
 
 Repositório do meu curso de Ciência da Computação iniciado em 2020.1
 
-![95%](https://progress-bar.xyz/95/?title=Progresso+no+curso:)
+![100%](https://progress-bar.xyz/100/?title=Progresso+no+curso:)
 
 #
 > ### Algumas observações importantes:
@@ -99,7 +99,7 @@ Status:| Disciplina: | Professor:
 :heavy_check_mark: | Interface Humano-Computador | MARCELO MARTINS DA SILVA
 :heavy_check_mark: | Sistemas Distribuídos | <a href="https://github.com/antoniorafaelbraga" targe="_blank">ANTONIO RAFAEL BRAGA</a>
 :heavy_check_mark: | Inteligência Artificial | SAMY SOARES PASSOS DE SÁ
-:x: | Teoria da Computação |
+:heavy_check_mark: | Teoria da Computação | ALEXANDRE MATOS ARRUDA
 
 </div>
 
@@ -109,7 +109,7 @@ Status:| Disciplina: | Professor:
 Status:| Disciplina: | Professor:
 :---:|:---|:---
 :heavy_check_mark: | Projeto de Pesquisa Científica e Tecnológica | MARCOS DEVANER DO NASCIMENTO 
-:heavy_check_mark: | Trabalho de Conclusão de Curso I | MICHEL SALES BONFIM
+:heavy_check_mark: | Trabalho de Conclusão de Curso I | <a href="https://github.com/michelsb" target="_blank">MICHEL SALES BONFIM</a> 
 :heavy_check_mark: | Estágio Supervisionado I | <a href="https://github.com/regispires" targe="_blank">REGIS PIRES MARAGALHÃES</a>
 :heavy_check_mark: | Empreendedorismo | MARCELO MARTINS DA SILVA
 
@@ -121,7 +121,7 @@ Status:| Disciplina: | Professor:
 
 Status:| Disciplina: | Professor:
 :---:|:---|:---
-:x: | Trabalho de Conclusão de Curso II | 
+:heavy_check_mark: | Trabalho de Conclusão de Curso II | <a href="https://github.com/michelsb" target="_blank">MICHEL SALES BONFIM</a> 
 :heavy_check_mark: | Estágio Supervisionado II | <a href="https://github.com/regispires" targe="_blank">REGIS PIRES MARAGALHÃES</a>
 </div>
 
