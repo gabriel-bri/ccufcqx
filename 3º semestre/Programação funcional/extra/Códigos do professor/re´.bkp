@@ -1,0 +1,3 @@
+join [] _ = []
+join [a] _   = [a]
+join(a:ls) w = a ++ w ++ (join ls w) 

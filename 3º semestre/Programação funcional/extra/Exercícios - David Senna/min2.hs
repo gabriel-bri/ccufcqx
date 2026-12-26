@@ -1,0 +1,1 @@
+min2 x y = minimum[x, y]

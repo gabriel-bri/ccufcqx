@@ -1,0 +1,1 @@
+min3 x y z = minimum[x, y, z]
