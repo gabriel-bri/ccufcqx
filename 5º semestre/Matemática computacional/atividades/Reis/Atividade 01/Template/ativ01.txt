@@ -1,0 +1,23 @@
+
+
+Unisersidade Federal do Ceará
+Campus de  Quixadá
+Matemática Computacional
+Professor Ricardo Reis
+Atividade 01. 2026-1
+
+----
+
+Resolver sistema linear pelo método de Jacobi usando matrizes. Entrada,
+
+C: matriz de coeficientes;
+f: vetor de termos independentes;
+approx: valor inicial de aproximação da solução;
+n: total de iterações permitidas;
+tol: tolerância para norma do máximo;
+res : solução calculada (retorne um vetor vazio se não puder encontrar solução);
+
+
+
+
+ 

@@ -1,0 +1,16 @@
+
+é imprecidível tomar duas precauções antes de submeter uma atividade em matemática computacional,
+
+1. Se o arquivo de base for exemplo,
+
+ativ01_mat.m
+
+então substitua 'mat' por sua matrícula,
+
+ativ01_0123456.m
+
+Não adicione nada mais que a matrícula.
+
+2. Repita o mesmo processo com o nome da função dentro do arquivo. Não esqueça que arquivo e função em octave devem ser idênticos.
+
+OBS: É livre por quaisquer outras informações dentro do arquivo desde que comentadas. 

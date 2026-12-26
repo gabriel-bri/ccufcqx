@@ -1,0 +1,38 @@
+            
+Aulas: 36
+
+
+-introdução a métosos numéricos (2)
+-erros de arredondamento, truncamento e propagação de erros
+-convergência numérica.
+
+Solução de sistemas lineares (6 )
+- eliminação de Gauss
+- eliminação de gauss-jordan
+-método de Gauss-jacob
+-método de gauss seidel
+
+raízes de equações 
+-método da bisseção
+- Método da falsa posição
+- método do ponto fixo
+ -métoso da secante
+-método de Newton-Raphson
+-Raízes de polinômios e a redução de Briot Rufini
+
+interpolação
+-interpolação polinomial
+-interpolaçãode lagrange
+-interpolação por spline
+- interpolação de Newton
+
+- Newton Cotes  
+-- regra do trapézio
+-- regra de simpson 1/3
+-- Regra de Simpson 3/8
+-quadratura gaussiana
+- Extrapolação de Richardson e o método de Romberg
+
+Programação Linear
+- modelagem de problemas
+-método simplex

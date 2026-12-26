@@ -1,0 +1,13 @@
+Unisersidade Federal do Ceará
+Campus de  Quixadá
+Matemática Computacional
+Professor Ricardo Reis
+Atividade 02. 2026-1
+
+----
+
+Modificar o método da secante para calcular a raíz de uma função dadas três aproximações iniciais. Ao invés da secante use uma parábola passando pelos três valores iniciais . Verifique o total de iterações necessárias e compare com o método da secante. Faça isso com pelo menos dez funções diferentes e coloque os resultados numa tabela.
+
+ver arquivo auto explicativo anexado: tabela_mat.m
+
+Subimissão: submeta o arquivo tabela_mat.m substituindo mat por sua matrícula
